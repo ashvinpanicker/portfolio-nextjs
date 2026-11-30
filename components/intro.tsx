@@ -64,16 +64,9 @@ export default function Intro() {
     >
       <div className="flex items-center justify-center">
         <div className="relative">
-          <motion.div
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{
-              type: "tween",
-              duration: 0.2,
-            }}
-          >
+          <motion.div>
             <Image
-              src="/AP2.png"
+              src="/AP2.webp"
               alt="Ashvin portrait"
               width="192"
               height="192"
