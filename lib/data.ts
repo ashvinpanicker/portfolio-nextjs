@@ -156,7 +156,7 @@ export const projectsData = [
     description:
       "A free, open-source Splitwise alternative for group trips. Unlimited expenses, smart settle-up in the fewest payments, itemized bills, pay links for UPI, PayPal and crypto, and offline mode.",
     tags: ["Next.js", "Supabase", "Cloudflare Workers", "TypeScript", "PWA"],
-    imageUrl: "/tripsplit-ss.png",
+    imageUrl: "/tripsplit-ss.webp",
     externalLink: "https://gotripsplit.app",
   },
   {
@@ -164,7 +164,7 @@ export const projectsData = [
     description:
       "An e-commerce platform for a local business, featuring a custom-built shopify theme with integrated payment gateways and inventory management.",
     tags: ["Shopify", "Razorpay", "Liquid", "Meta Business Suite"],
-    imageUrl: "/stashkart.png",
+    imageUrl: "/stashkart.webp",
     externalLink: "https://stashkart.in",
   },
   {
@@ -179,7 +179,7 @@ export const projectsData = [
     title: "Hotel Tashi Delek",
     description: "A boutique hotel website with integrated emails reservations system, showcasing rooms and amenities with a focus on user experience.",
     tags: ["React", "Supabase Edge Functions", "Supabase DB"],
-    imageUrl: "/HTD-Website.png",
+    imageUrl: "/HTD-Website.webp",
     externalLink: " https://hoteltashidelek.com/",
   },
   {
@@ -187,7 +187,7 @@ export const projectsData = [
     description:
       "Managed the website, event updates, and online booking system for a boutique resort and watersports academy in Tamil Nadu.",
     tags: ["Wordpress", "SEO", "Page speed optimization"],
-    imageUrl: "/aqua_wallpaper.png",
+    imageUrl: "/aqua_wallpaper.webp",
     externalLink: "https://aquaoutback.com",
   },
   {
@@ -195,7 +195,7 @@ export const projectsData = [
     description:
       "Maintained the website for an international golf tournament, ensuring a seamless user experience and effective online presence.",
     tags: ["Webflow", "Wordpress", "Responsive Web Design"],
-    imageUrl: "/wtsc.png",
+    imageUrl: "/wtsc.webp",
     externalLink: "https://www.worldteamsgolf.com/",
   },
   {
@@ -210,35 +210,35 @@ export const projectsData = [
     title: "Siree Academy",
     description: "A lead-generation and marketing website for a premium Science & Math home tuition academy in Hyderabad.",
     tags: ["React", "SEO", "Web Design"],
-    imageUrl: "/siree-ss.png",
+    imageUrl: "/siree-ss.webp",
     externalLink: "https://www.sireetuitions.com/",
   },
   {
     title: "AI Visual Merch Designer",
     description: "An interactive web application allowing users to generate custom merchandise designs using AI.",
     tags: ["React", "AI/ML", "API Integration"],
-    imageUrl: "/aimerch-ss.png",
+    imageUrl: "/aimerch-ss.webp",
     externalLink: "https://ai-merch-frontend.onrender.com/",
   },
   {
     title: "MIRA - Smart Mirror",
     description: "Created a smart mirror prototype to explore home automation technologies, integrating hardware and software seamlessly.",
     tags: ["Raspberry PI", "Javascript", "Linux", "MMM", "Carpentry"],
-    imageUrl: "/MIRA.jpeg",
+    imageUrl: "/MIRA.webp",
     externalLink: "https://magicmirror.builders/",
   },
   {
     title: "PomoDoto",
     description: "A gamified Pomodoro timer built for Dota 2 players. Turn focus sessions into gaming credits.",
     tags: ["React", "TypeScript", "Productivity"],
-    imageUrl: "/pomodoto-ss.png",
+    imageUrl: "/pomodoto-ss.webp",
     externalLink: "https://pomodoto.vercel.app/",
   },
   {
     title: "Truztee Website",
     description: "A corporate platform delivering premium golf benefits and lifestyle rewards to banks and enterprise clients.",
     tags: ["B2B", "Web Development", "UI/UX"],
-    imageUrl: "/truztee-ss.png",
+    imageUrl: "/truztee-ss.webp",
     externalLink: "https://www.truztee.com/",
   },
 
@@ -246,7 +246,7 @@ export const projectsData = [
     title: "Studio Amaidhi",
     description: "A clean, minimalist portfolio website for an architecture and design studio.",
     tags: ["Wix", "Web Design", "Portfolio"],
-    imageUrl: "/amaidhi-ss.jpg",
+    imageUrl: "/amaidhi-ss.webp",
     externalLink: "https://shakthinataraj1987.wixsite.com/studio-amaidhi",
   },
 
@@ -266,7 +266,7 @@ export const projectsData = [
     description:
       "Watch Higher Quality Rewindable Youtube Streams with all of the action from Twitch Chat on a single page. The best of both worlds.",
     tags: ["Bolt.new", "Kilo Code AI", "Gemini Glash 2.5", "Vibecoding"],
-    imageUrl: "/youtwitch-app.png",
+    imageUrl: "/youtwitch-app.webp",
     externalLink: "https://youtwitch.vercel.app",
   },
   {
@@ -274,7 +274,7 @@ export const projectsData = [
     description:
       "Designed and developed a rewards portal interface for a leading financial institution, enabling users to redeem points for golf-related benefits.",
     tags: ["React", "Javascript", "HTML5", "CSS3"],
-    imageUrl: "/IDFC.png",
+    imageUrl: "/IDFC.webp",
     externalLink: "https://golftripz-prototype.vercel.app/",
   },
 
@@ -282,14 +282,14 @@ export const projectsData = [
   //   title: "Fuja - Content Monetization",
   //   description: "Fuja utilizes the bitcoin lightning network to allow users to stream money for the video streamed to them from their favorite celebrities.",
   //   tags: ["Webflow", "UI/UX Design", "CMS"],
-  //   imageUrl: "/fuja.png",
+  //   imageUrl: "/fuja.webp",
   //   externalLink: "https://fuja.webflow.io/",
   // },
   // {
   //   title: "Heboga",
   //   description: "Quick marketing website for a local confectionary business, built with React and hosted on Vercel.",
   //   tags: ["React", "KiloCode AI", "Godaddy"],
-  //   imageUrl: "/chillimilli.jpeg",
+  //   imageUrl: "/chillimilli.webp",
   //   externalLink: " https://heboga.com/",
   // },
   {
@@ -297,14 +297,14 @@ export const projectsData = [
     description:
       "A simple react app that allows you to visualize statistics of your choice in a clean and interactive way.",
     tags: ["Vibe Coding", "ReactJS", "Typescript"],
-    imageUrl: "/xppro.png",
+    imageUrl: "/xppro.webp",
     externalLink: "https://xppro.vercel.app/",
   },
   {
     title: "Intentional Living",
     description: "A community to help people reduce their screen time by sharing goals and holding each other accountable. Want to join? Get in touch!",
     tags: ["Community management", "Productivity", "Mindfulness"],
-    imageUrl: "/Intentional_Living.png",
+    imageUrl: "/Intentional_Living.webp",
     externalLink: "https://docs.google.com/spreadsheets/d/1GZilnK9TAB8eKam6J1dEkUE23r4H686ke6jXxCWYXT4/edit?disco=AAABd7Z5zZ0",
   },
   {
@@ -312,7 +312,7 @@ export const projectsData = [
     description:
       "My free open source solutions to the React Practice Calendar challenges by the reactpractice.dev team.",
     tags: ["React.js", "TypeScript", "CSS"],
-    imageUrl: "/react-practice-calendar.png",
+    imageUrl: "/react-practice-calendar.webp",
     externalLink: "https://react-practice-calendar.vercel.app/",
   },
   {
@@ -320,7 +320,7 @@ export const projectsData = [
     description:
       "Built a merchant application for accepting Bitcoin via the Lightning Network, featuring a user-friendly Cashier UI for seamless transactions.",
     tags: ["React-Native", "bitcoind", "C-Lightning", "RPC"],
-    imageUrl: "/BTC_Merchant_app.png",
+    imageUrl: "/BTC_Merchant_app.webp",
     externalLink: "https://github.com/ashvinpanicker/cln-pay",
   },
   {
@@ -328,7 +328,7 @@ export const projectsData = [
     description:
       "Developed a responsive frontend for an AI-powered chatbot, boosting user engagement and optimizing integration for seamless deployment on client websites.",
     tags: ["ReactJS", "Javascript", "Typescript", "HTML/CSS"],
-    imageUrl: "/Chatbot-ss.png",
+    imageUrl: "/Chatbot-ss.webp",
     externalLink: "https://github.com/ashvinpanicker/react-tsx-chatbot",
   },
   {
@@ -336,7 +336,7 @@ export const projectsData = [
     description:
       "Utilized machine learning models to analyze datasets and predict heart health. Implemented efficient algorithms for AI-driven healthcare solutions.",
     tags: ["AI/ML", "Orange3", "Python", "scikit-learn"],
-    imageUrl: "/heartRiskAnalysis.png",
+    imageUrl: "/heartRiskAnalysis.webp",
     externalLink: "/College-Paper.pdf",
   },
 ] as const;
